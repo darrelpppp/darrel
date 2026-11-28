@@ -1,0 +1,57 @@
+# darrelpppp.github.io
+
+my portfolio. one hand-written page — html, css, and a little javascript.
+no framework, no build step, no bundler. it deploys straight to github pages.
+
+**live at [darrelpppp.github.io](https://darrelpppp.github.io)**
+
+## what's inside
+
+```
+index.html                 the whole page
+assets/style.css           paper + ink styling, lowercase type, one vermilion accent
+assets/main.js             scroll reveal and the footer year
+assets/favicon.svg         the little seal
+.github/workflows/pages.yml  deploys main to github pages
+```
+
+## run it locally
+
+any static server works. from this folder:
+
+```bash
+python -m http.server 8000
+```
+
+then open <http://localhost:8000>. editing `index.html` and refreshing is enough —
+there is nothing to rebuild.
+
+## edit the content
+
+everything is in `index.html`, in order: hero, work, about, stack, contact.
+
+- **projects** — each one is an `<article class="project">`. copy a block, change the
+  title, description, tags, year, and link. the `01`–`04` labels are written by hand.
+- **email / linkedin** — in the contact section there is a `<!-- contact: ... -->` comment.
+  add a `<a class="contact-link" href="mailto:you@example.com">` next to github and it
+  picks up the same styling.
+- **year** — the footer year updates itself.
+
+## deploy
+
+`main` deploys on every push through github actions:
+
+1. actions builds the artifact from the repo root,
+2. `actions/deploy-pages` publishes it,
+3. the site appears at <https://darrelpppp.github.io> in about a minute.
+
+pages must be set to **build and deployment → github actions** in
+*settings → pages* (the workflow asks for this itself, but check it once if a deploy fails).
+`.nojekyll` is here so github serves the files as-is.
+
+## notes on the style
+
+lowercase throughout, cream paper, sumi ink, hairline rules, a vertical japanese
+label in the hero, and a single vermilion seal. headings are set in Newsreader with
+system mincho as the japanese fallback. no dark mode, no analytics, no dependencies
+beyond one web font.
