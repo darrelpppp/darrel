@@ -759,3 +759,55 @@ a:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------- print ---------- */
+
+@media print {
+  body {
+    background: #fff;
+    font-size: 10.5pt;
+  }
+
+  body::before,
+  .site-head,
+  .vertical,
+  .seal,
+  .back-top,
+  .foot-meta {
+    display: none;
+  }
+
+  .wrap {
+    width: 100%;
+  }
+
+  .hero {
+    padding: 0 0 1.2rem;
+  }
+
+  .hero-foot,
+  .about-grid,
+  .stack-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .section {
+    padding: 1.1rem 0;
+    break-inside: avoid;
+  }
+
+  .project {
+    break-inside: avoid;
+    padding: 0.9rem 0;
+  }
+
+  .project:hover,
+  .contact-link:hover {
+    background: none;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
