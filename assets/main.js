@@ -1,4 +1,4 @@
-/* quiet interactions: scroll reveal + current year. nothing else. */
+/* quiet interactions: scroll reveal. nothing else. */
 
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const sections = document.querySelectorAll(".reveal");
@@ -21,6 +21,3 @@ if (reduced || !("IntersectionObserver" in window)) {
   sections.forEach((el) => observer.observe(el));
 }
 
-document.querySelectorAll("[data-year]").forEach((el) => {
-  el.textContent = new Date().getFullYear();
-});
