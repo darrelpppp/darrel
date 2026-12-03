@@ -273,18 +273,46 @@ a:focus-visible {
   vertical-align: 0.14em;
 }
 
-/* kaizen, set vertically in the top corner */
+/* kaizen, set vertically in the top corner, repeating and fading down */
 .vertical {
   position: absolute;
-  top: 1.7rem;
+  top: 1.6rem;
   right: 0;
   margin: 0;
   writing-mode: vertical-rl;
-  font-size: clamp(1.15rem, 1.7vw, 1.45rem);
-  letter-spacing: 0.14em;
+  line-height: 1.1;
+  letter-spacing: 0.12em;
   color: var(--ink-soft);
-  opacity: 0.62;
   user-select: none;
+}
+
+.vertical span {
+  display: inline;
+}
+
+.vertical span:nth-child(1) {
+  font-size: clamp(1.15rem, 1.7vw, 1.45rem);
+  opacity: 0.62;
+}
+
+.vertical span:nth-child(2) {
+  font-size: clamp(0.98rem, 1.42vw, 1.18rem);
+  opacity: 0.46;
+}
+
+.vertical span:nth-child(3) {
+  font-size: clamp(0.82rem, 1.15vw, 0.95rem);
+  opacity: 0.32;
+}
+
+.vertical span:nth-child(4) {
+  font-size: clamp(0.68rem, 0.92vw, 0.76rem);
+  opacity: 0.2;
+}
+
+.vertical span:nth-child(5) {
+  font-size: clamp(0.56rem, 0.72vw, 0.6rem);
+  opacity: 0.1;
 }
 
 /* ---------- sections ---------- */
@@ -450,7 +478,7 @@ a:focus-visible {
 
 .about-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
   gap: clamp(2rem, 5vw, 4rem);
   margin-top: clamp(1.6rem, 3vh, 2.4rem);
 }
@@ -490,11 +518,11 @@ a:focus-visible {
 
 .now li {
   display: grid;
-  grid-template-columns: 6.1rem minmax(0, 1fr);
-  gap: 0.8rem;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: 0.7rem;
   padding: 0.55rem 0;
   border-bottom: 1px dotted var(--rule);
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   color: var(--ink-soft);
 }
 
