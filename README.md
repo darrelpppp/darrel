@@ -28,14 +28,17 @@ there is nothing to rebuild.
 
 ## edit the content
 
-everything is in `index.html`, in order: hero, work, about, stack, contact.
+everything is in `index.html`, in order: hero, work, experience, about, stack, contact.
 
 - **projects** — each one is an `<article class="project">`. copy a block, change the
-  title, description, tags, year, and link. the `01`–`03` labels are written by hand.
+  title, description, tags, year, and link. the `01`–`04` labels are written by hand.
+- **experience** — the same `<article class="project">` block, without tags. the organization
+  and dates sit in `.project-meta` on the right.
 - **contact** — the email, linkedin and github rows are at the bottom. change the `href`
   and the handle text to update them.
-- **kaizen** — the vertical mark in the hero is one element,
-  `<p class="vertical" lang="ja">改善</p>`.
+- **kaizen** — the vertical mark in the hero repeats inside `<p class="vertical" lang="ja">`.
+  each `<span>` gets a smaller size and lower opacity in `assets/style.css`, so it fades
+  down the corner.
 
 ## deploy
 
