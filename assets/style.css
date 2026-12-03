@@ -273,17 +273,17 @@ a:focus-visible {
   vertical-align: 0.14em;
 }
 
-/* vertical japanese accent */
+/* kaizen, set vertically in the top corner */
 .vertical {
   position: absolute;
-  top: 2.2rem;
-  right: -0.4rem;
+  top: 1.7rem;
+  right: 0;
   margin: 0;
   writing-mode: vertical-rl;
-  font-size: 0.76rem;
-  letter-spacing: 0.5em;
-  color: var(--muted);
-  opacity: 0.5;
+  font-size: clamp(1.15rem, 1.7vw, 1.45rem);
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  opacity: 0.62;
   user-select: none;
 }
 
