@@ -12,6 +12,7 @@ index.html                 the whole page
 assets/style.css           paper + ink styling, lowercase type, one vermilion accent
 assets/main.js             scroll reveal
 assets/favicon.svg         the little seal
+assets/resume.pdf          the pdf behind the resume link in the header
 .github/workflows/pages.yml  deploys main to github pages
 ```
 
@@ -28,8 +29,10 @@ there is nothing to rebuild.
 
 ## edit the content
 
-everything is in `index.html`, in order: hero, work, experience, about, stack, contact.
+everything is in `index.html`, in order: hero, projects, experience, about, stack, contact.
 
+- **resume** — the link at the left of the header points at `assets/resume.pdf`. replace
+  that file to swap the resume; the `href` only changes if the filename does.
 - **projects** — each one is an `<article class="project">`. copy a block, change the
   title, description, tags, year, and link. the `01`–`04` labels are written by hand.
 - **experience** — the same `<article class="project">` block, without tags. the organization
