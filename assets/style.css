@@ -273,46 +273,96 @@ a:focus-visible {
   vertical-align: 0.14em;
 }
 
-/* kaizen, set vertically in the top corner, repeating and fading down */
+/* kaizen, set down the top corner: repeating, tilting, and fading out */
 .vertical {
   position: absolute;
   top: 1.6rem;
   right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
   margin: 0;
-  writing-mode: vertical-rl;
-  line-height: 1.1;
-  letter-spacing: 0.12em;
+  line-height: 1;
   color: var(--ink-soft);
   user-select: none;
 }
 
 .vertical span {
-  display: inline;
+  display: block;
+  transform-origin: center;
 }
 
 .vertical span:nth-child(1) {
   font-size: clamp(1.15rem, 1.7vw, 1.45rem);
   opacity: 0.62;
+  transform: rotate(-7deg);
 }
 
 .vertical span:nth-child(2) {
-  font-size: clamp(0.98rem, 1.42vw, 1.18rem);
-  opacity: 0.46;
+  font-size: clamp(1rem, 1.45vw, 1.24rem);
+  opacity: 0.54;
+  transform: rotate(5deg);
 }
 
 .vertical span:nth-child(3) {
-  font-size: clamp(0.82rem, 1.15vw, 0.95rem);
-  opacity: 0.32;
+  font-size: clamp(0.87rem, 1.24vw, 1.07rem);
+  opacity: 0.46;
+  transform: rotate(-4deg);
 }
 
 .vertical span:nth-child(4) {
-  font-size: clamp(0.68rem, 0.92vw, 0.76rem);
-  opacity: 0.2;
+  font-size: clamp(0.76rem, 1.04vw, 0.92rem);
+  opacity: 0.38;
+  transform: rotate(7deg);
 }
 
 .vertical span:nth-child(5) {
-  font-size: clamp(0.56rem, 0.72vw, 0.6rem);
+  font-size: clamp(0.66rem, 0.88vw, 0.79rem);
+  opacity: 0.31;
+  transform: rotate(-6deg);
+}
+
+.vertical span:nth-child(6) {
+  font-size: clamp(0.58rem, 0.76vw, 0.69rem);
+  opacity: 0.24;
+  transform: rotate(4deg);
+}
+
+.vertical span:nth-child(7) {
+  font-size: clamp(0.52rem, 0.66vw, 0.6rem);
+  opacity: 0.18;
+  transform: rotate(-8deg);
+}
+
+.vertical span:nth-child(8) {
+  font-size: clamp(0.46rem, 0.58vw, 0.53rem);
+  opacity: 0.12;
+  transform: rotate(5deg);
+}
+
+.vertical span:nth-child(9) {
+  font-size: clamp(0.42rem, 0.52vw, 0.47rem);
   opacity: 0.1;
+  transform: rotate(-6deg);
+}
+
+.vertical span:nth-child(10) {
+  font-size: clamp(0.39rem, 0.46vw, 0.42rem);
+  opacity: 0.07;
+  transform: rotate(7deg);
+}
+
+.vertical span:nth-child(11) {
+  font-size: clamp(0.36rem, 0.42vw, 0.38rem);
+  opacity: 0.05;
+  transform: rotate(-5deg);
+}
+
+.vertical span:nth-child(12) {
+  font-size: clamp(0.34rem, 0.38vw, 0.35rem);
+  opacity: 0.04;
+  transform: rotate(6deg);
 }
 
 /* ---------- sections ---------- */
