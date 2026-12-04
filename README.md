@@ -1,9 +1,12 @@
-# darrelpppp.github.io
+# darrel
 
 my portfolio. one hand-written page: html, css, and a little javascript.
 no framework, no build step, no bundler. it deploys straight to github pages.
 
-**live at [darrelpppp.github.io](https://darrelpppp.github.io)**
+**live at [darrelpppp.github.io/darrel](https://darrelpppp.github.io/darrel/)**
+
+the root url, <https://darrelpppp.github.io>, still works: a second tiny repo named
+`darrelpppp.github.io` holds a redirect to this one.
 
 ## what's inside
 
@@ -49,7 +52,7 @@ everything is in `index.html`, in order: hero, projects, experience, about, stac
 
 1. actions builds the artifact from the repo root,
 2. `actions/deploy-pages` publishes it,
-3. the site appears at <https://darrelpppp.github.io> in about a minute.
+3. the site appears at <https://darrelpppp.github.io/darrel/> in about a minute.
 
 pages must be set to **build and deployment → github actions** in
 *settings → pages* (the workflow asks for this itself, but check it once if a deploy fails).
