@@ -581,6 +581,12 @@ a:focus-visible {
   color: var(--ink-soft);
 }
 
+.contact-lead,
+.contact-links,
+.back-top {
+  margin-left: calc(var(--rail) + var(--gutter));
+}
+
 .contact-links {
   display: flex;
   flex-direction: column;
@@ -693,7 +699,10 @@ a:focus-visible {
   .projects,
   .section-body,
   .about-grid,
-  .stack-grid {
+  .stack-grid,
+  .contact-lead,
+  .contact-links,
+  .back-top {
     margin-left: 0;
   }
 
