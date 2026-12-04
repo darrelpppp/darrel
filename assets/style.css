@@ -133,7 +133,7 @@ a:focus-visible {
   display: flex;
   gap: clamp(1rem, 2.4vw, 2.2rem);
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.74rem;
   letter-spacing: 0.13em;
 }
 
@@ -162,7 +162,7 @@ a:focus-visible {
   align-items: center;
   gap: 0.9rem;
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.74rem;
   letter-spacing: 0.16em;
   color: var(--muted);
 }
@@ -250,7 +250,7 @@ a:focus-visible {
 
 .hero-meta dt {
   font-family: var(--mono);
-  font-size: 0.64rem;
+  font-size: 0.7rem;
   letter-spacing: 0.1em;
   color: var(--muted);
   padding-top: 0.28rem;
@@ -258,7 +258,7 @@ a:focus-visible {
 
 .hero-meta dd {
   margin: 0;
-  font-size: 0.92rem;
+  font-size: 0.95rem;
   color: var(--ink-soft);
 }
 
@@ -385,7 +385,7 @@ a:focus-visible {
   align-items: baseline;
   gap: 0.85rem;
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.74rem;
   letter-spacing: 0.13em;
   color: var(--muted);
 }
@@ -429,7 +429,7 @@ a:focus-visible {
 
 .project {
   display: grid;
-  grid-template-columns: 2.4rem minmax(0, 1fr) 8.5rem;
+  grid-template-columns: 2.4rem minmax(0, 1fr) 10rem;
   column-gap: 1.4rem;
   padding: 2rem 0.9rem 2.05rem 0.6rem;
   border-top: 1px solid var(--rule-soft);
@@ -448,7 +448,7 @@ a:focus-visible {
   margin: 0;
   padding-top: 0.5rem;
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: 0.76rem;
   letter-spacing: 0.08em;
   color: var(--muted);
   transition: color 0.4s var(--ease);
@@ -479,7 +479,7 @@ a:focus-visible {
 .project-body p {
   margin: 0.45rem 0 0.9rem;
   max-width: 60ch;
-  font-size: 0.94rem;
+  font-size: 0.96rem;
   color: var(--ink-soft);
 }
 
@@ -503,7 +503,7 @@ a:focus-visible {
   padding: 0;
   list-style: none;
   font-family: var(--mono);
-  font-size: 0.66rem;
+  font-size: 0.72rem;
   letter-spacing: 0.06em;
   color: var(--muted);
 }
@@ -517,7 +517,7 @@ a:focus-visible {
   margin: 0;
   padding-top: 0.5rem;
   font-family: var(--mono);
-  font-size: 0.66rem;
+  font-size: 0.72rem;
   line-height: 1.9;
   letter-spacing: 0.04em;
   text-align: right;
@@ -537,7 +537,7 @@ a:focus-visible {
   margin: 0 0 1.1rem;
   max-width: 58ch;
   color: var(--ink-soft);
-  font-size: 0.98rem;
+  font-size: 1rem;
 }
 
 .about-copy p:first-child::first-letter {
@@ -557,7 +557,7 @@ a:focus-visible {
 }
 
 .now .eyebrow {
-  font-size: 0.62rem;
+  font-size: 0.68rem;
 }
 
 .now ul {
@@ -568,20 +568,20 @@ a:focus-visible {
 
 .now li {
   display: grid;
-  grid-template-columns: 4.4rem minmax(0, 1fr);
+  grid-template-columns: 4.3rem minmax(0, 1fr);
   gap: 0.7rem;
   padding: 0.55rem 0;
   border-bottom: 1px dotted var(--rule);
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   color: var(--ink-soft);
 }
 
 .now li span {
   font-family: var(--mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
   color: var(--muted);
-  padding-top: 0.32rem;
+  padding-top: 0.3rem;
 }
 
 /* ---------- stack ---------- */
@@ -598,7 +598,7 @@ a:focus-visible {
   padding-bottom: 0.55rem;
   border-bottom: 1px solid var(--rule);
   font-family: var(--mono);
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   letter-spacing: 0.14em;
   color: var(--muted);
 }
@@ -611,7 +611,7 @@ a:focus-visible {
 
 .stack-col li {
   padding: 0.4rem 0;
-  font-size: 0.95rem;
+  font-size: 0.97rem;
   color: var(--ink-soft);
   border-bottom: 1px dotted transparent;
   transition: border-color 0.4s var(--ease), color 0.4s var(--ease);
@@ -676,7 +676,7 @@ a:focus-visible {
 
 .contact-handle {
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.74rem;
   letter-spacing: 0.06em;
   color: var(--muted);
 }
@@ -692,7 +692,7 @@ a:focus-visible {
   gap: 0.55rem;
   margin-top: 2.6rem;
   font-family: var(--mono);
-  font-size: 0.66rem;
+  font-size: 0.72rem;
   letter-spacing: 0.1em;
   color: var(--muted);
   text-decoration: none;
@@ -716,7 +716,7 @@ a:focus-visible {
   gap: 0.5rem 2rem;
   padding: 1.6rem 0 2.4rem;
   font-family: var(--mono);
-  font-size: 0.64rem;
+  font-size: 0.7rem;
   letter-spacing: 0.05em;
   color: var(--muted);
 }
@@ -739,6 +739,17 @@ a:focus-visible {
 }
 
 /* ---------- responsive ---------- */
+
+/* the about columns need room for the wider type; below this they stack */
+@media (max-width: 1080px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .now {
+    max-width: 30rem;
+  }
+}
 
 @media (max-width: 900px) {
   .section-head {
@@ -785,9 +796,9 @@ a:focus-visible {
   }
 
   .site-nav {
-    gap: 0.9rem;
-    font-size: 0.62rem;
-    letter-spacing: 0.08em;
+    gap: 0.85rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
   }
 
   .hero {
